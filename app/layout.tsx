@@ -4,14 +4,14 @@ import { GalleryProvider } from "@/components/GalleryProvider";
 
 export const metadata: Metadata = {
   title:
-    "Grupo ACA · Hoteles, restaurantes y el muelle frente a la Laguna de los Siete Colores · Bacalar",
+    "Adara · Salón de Eventos · Bodas, XV años y celebraciones",
   description:
-    "Grupo ACA reúne hoteles, hostal, restaurantes, un muelle con paseos y departamentos frente a la Laguna de los Siete Colores en Bacalar, Quintana Roo.",
-  metadataBase: new URL("https://acagroupbacalar.com"),
+    "Adara es un salón de eventos premium para bodas, XV años, eventos corporativos y celebraciones sociales. Servicio, montaje y paquetes a tu medida.",
+  metadataBase: new URL("https://adaraeventos.com"),
   openGraph: {
-    title: "Grupo ACA · Bacalar",
+    title: "Adara · Salón de Eventos",
     description:
-      "Hoteles, hostal, restaurantes y un muelle con paseos por la Laguna de los Siete Colores.",
+      "Bodas, XV años y celebraciones de ensueño en un espacio elegante con servicio premium.",
     locale: "es_MX",
     type: "website",
   },

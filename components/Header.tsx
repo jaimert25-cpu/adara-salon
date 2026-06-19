@@ -3,11 +3,11 @@
 import { useEffect, useState } from "react";
 
 const navLinks = [
-  { href: "#hospedaje", label: "Hospedaje" },
-  { href: "#muelle", label: "El Muelle" },
-  { href: "#restaurantes", label: "Restaurantes" },
-  { href: "#departamentos", label: "Departamentos" },
-  { href: "#bacalar", label: "Bacalar" },
+  { href: "#top", label: "Inicio" },
+  { href: "#servicios", label: "Servicios" },
+  { href: "#galeria", label: "Galería" },
+  { href: "#paquetes", label: "Paquetes" },
+  { href: "#contacto", label: "Contacto" },
 ];
 
 export default function Header() {
@@ -25,8 +25,8 @@ export default function Header() {
     <header className={solid ? "solid" : ""}>
       <div className="wrap nav">
         <a href="#top" className="logo">
-          <span className="mark">ACA</span>
-          <span className="sub">Grupo · Bacalar</span>
+          <span className="mark">Adara</span>
+          <span className="sub">Salón de Eventos</span>
         </a>
         <nav className={"links" + (menuOpen ? " open" : "")}>
           {navLinks.map((l) => (
@@ -34,8 +34,8 @@ export default function Header() {
               {l.label}
             </a>
           ))}
-          <a href="#reservar" className="btn" onClick={() => setMenuOpen(false)}>
-            Reservar
+          <a href="#contacto" className="btn" onClick={() => setMenuOpen(false)}>
+            Cotizar
           </a>
         </nav>
         <div className="burger" onClick={() => setMenuOpen((o) => !o)}>

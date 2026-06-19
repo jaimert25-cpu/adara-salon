@@ -8,7 +8,7 @@ export default function Hero() {
         <Image
           className="hero-img"
           src={site.hero}
-          alt="Laguna de los Siete Colores, Bacalar"
+          alt="Salón de eventos Adara"
           fill
           priority
           sizes="100vw"
@@ -17,15 +17,15 @@ export default function Hero() {
       </div>
       <div className="wrap hero-inner">
         <p className="eyebrow reveal d1">
-          Bacalar · Quintana Roo · Pueblo Mágico
+          Adara · Salón de Eventos
         </p>
         <h1 className="reveal d2">
-          Vive Bacalar frente a la{" "}
-          <em>Laguna de los Siete Colores</em>
+          El lugar donde tus momentos se vuelven{" "}
+          <em>inolvidables</em>
         </h1>
         <p className="lede reveal d3">
-          Hoteles, hostal, restaurantes y un muelle con paseos por la laguna.
-          Una sola familia de negocios para tu viaje: Grupo ACA.
+          Bodas, XV años y celebraciones de ensueño en un espacio elegante,
+          con servicio premium de principio a fin.
         </p>
       </div>
     </section>
